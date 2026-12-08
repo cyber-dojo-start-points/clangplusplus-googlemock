@@ -1,5 +1,5 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/clangpp_googlemock:8f9da96@sha256:f5d6572560b60432adbb8048954e368c71ead40b69785a5c952ab79a72ff21c7",
+  "image_name": "ghcr.io/cyber-dojo-languages/clangpp_googlemock:6707525@sha256:204e3ae77cb0812a38db418d37f41e012bf37efbe85c8f71f0982db4755747b5",
   "display_name": "C++ (clang++ 23.1.8), GoogleMock 1.18.0",
   "language": [
     "C++ (clang++)",
